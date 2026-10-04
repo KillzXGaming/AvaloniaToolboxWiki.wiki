@@ -26,7 +26,6 @@ Nintendo GCN/Wii
 | :--- | :---: | :---: | :---: |
 | RARC| ✅ | ✅ | |
 | U8| ✅ | ✅ | |
-
 | SZP| ✅ | ✅ | Yay0 compression. |
 | MDL| ✅ | ✅ | LM1 mdl models. Can export models and edit textures. |
 | BIN| ✅ | ✅ | LM1 bin models. Can export models and edit textures. |
