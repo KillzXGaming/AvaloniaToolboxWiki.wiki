@@ -80,6 +80,10 @@ Model/Effect/Resource data
 | Format | Read | Write | Notes|
 | :--- | :---: | :---: | :---: |
 | BFRES| ✅ | ✅ | |
+| BCRES/BCH| ✅ | ✅ | 3DS nideks, Export/import support and simple UI. For any advanced usage, CTR Studio is needed. |
+| BRRES| ✅ | ✅ | Wii models. Export/import support (static meshes only for import).  |
+| BMD/BDL| ✅ | ✅ | GCN models. Export with import planned. Can now preview BCK skeletal animations too. |
+| NSBMD| ✅ | ✅ | DS models. Export only. |
 | PTCL| ✅ | ✅ | Switch v20-v55. Wii U and 3DS planned.|
 | BMMDL| ✅ | ❌ | Metroid Dread model. |
 | GFMDL| ✅ | ✅ | Game freak model (older Switch games) |
@@ -130,7 +134,6 @@ Model/Effect/Resource data
 ### Planned
 | Format | Notes|
 | :--- | :---: |
-| CIDB | Collision format used in Link's Awakening Remake. |
 | CIDB | Collision format used in Link's Awakening Remake. |
 
 
