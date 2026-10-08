@@ -28,6 +28,9 @@ A list of supported formats (not all atm)
 | GAR| ✅ | ✅ | Grezzo Archive |
 | ZAR| ✅ | ✅ | Zelda/Grezzo Archive |
 | PAK| ✅ | ✅ | Retro Studios Archive (DKCTF + MPR) |
+| IGA_PAK| ✅ | ✅ | Crash Team Racing archive |
+| RES| ✅ | ✅ | Factor 5 archive (res/base). |
+| DAT| ✅ | ✅ | Factor 5 archive  (dat). |
 | DAT| ✅ | ❌ | Platinum Games DAT. |
 | PKZ| ✅ | ❌ | Platinum Games PKZ. |
 | XCI/NSP/NCA| ✅ | ❌ | Common rom formats. Latest version with game update support. |
@@ -36,8 +39,6 @@ A list of supported formats (not all atm)
 | ISO| ✅ | ❌ | GCN roms. |
 | DARC| ✅ | ❌ | Common 3DS archive. Saving is planned. |
 | NXARC| ✅ | ❌ | Switch archive. Forget what uses this. |
-
-
 
 ### Compression 
 
@@ -64,6 +65,15 @@ A list of supported formats (not all atm)
 | XTX| ✅ | ✅ | Common Switch texture format. Can now create new and add/remove in container. |
 | ASTC| ✅ | ✅ | Can now encode. |
 | BMTXT| ✅ | ✅ | Metroid Dread & Metroid Samus Returns textures. |
+| BFLIM| ✅ | ✅ | Common Wii U/3DS UI texture format. The settings now have a toggle to force 3DS bflim to display/edit properly for 3DS. |
+| BCLIM| ✅ | ✅ | Common 3DS UI texture format. |
+| TPL| ✅ | ✅ | Common Wii/GCN texture container format. Like all GCN texture formats, now has proper palette encoding support. |
+| BTI| ✅ | ✅ | Common GCN texture format. |
+| NUT| ✅ | ✅ | Wii U Namco texture container. |
+| CTPK| ✅ | ✅ | 3DS texture container. |
+| SIR0| ✅ | ✅ | 3DS texture. |
+| IGA_PAK| ✅ | ✅ | Crash Team Racing texture (Switch) |
+| STPL| ✅ | ❌ | Camelot compressed TPL. |
 
 Model/Effect/Resource data
 
@@ -82,6 +92,11 @@ Model/Effect/Resource data
 | MDL| ✅ | ✅ | LM1 mdl models. Can export models and edit textures. |
 | BIN| ✅ | ✅ | LM1 bin models. Can export models and edit textures. |
 | KEY| ✅ | ❌ | LM1 key animations. |
+| GE| ✅ | ❌ | Factor 5 Geometry mesh. |
+| SU| ✅ | ❌ | Factor 5 skeleton/scene tree. |
+| SBN| ✅ | ❌ | Camelot resource which has model/animation viewing. |
+| MT MDL| ✅ | ❌ | Monster Hunter model (Switch) |
+| MT TEX| ✅ | ❌ | Monster Hunter texture (Switch) |
 
 ### Audio
 | Format | Read | Write | Notes|
@@ -92,6 +107,12 @@ Model/Effect/Resource data
 | BCWAV| ✅ | ✅ | Can decode/encode and play back. |
 | BRWAV| ✅ | ✅ | Can decode/encode and play back. |
 | BFSTM| ✅ | ✅ | Can decode/encode and play back. |
+
+### UI
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
+| BFLYT/BCLYT/BRLYT| ✅ | ✅ | Fully editable with layout studio. |
+| BFLAN/BCLAN/BRLAN| ✅ | ✅ | Fully editable with layout studio. |
 
 ### Text
 | Format | Read | Write | Notes|
@@ -105,6 +126,13 @@ Model/Effect/Resource data
 | :--- | :---: | :---: | :---: |
 | CSB/CTB| ✅ | ✅ | Paper Mario WiiU/Switch Collision |
 | KCL| ✅ | ✅ | Common collision used in Wii U and older Switch games. |
+
+### Planned
+| Format | Notes|
+| :--- | :---: |
+| CIDB | Collision format used in Link's Awakening Remake. |
+| CIDB | Collision format used in Link's Awakening Remake. |
+
 
 ## BYAML
 
