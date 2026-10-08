@@ -32,6 +32,9 @@ A list of supported formats (not all atm)
 | AAMP| ✅ | ✅ | Versions 1 - 2 |
 
 ### Texture
+
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
 | GTX| ✅ | ✅ | Common Wii U texture format. Can now add/remove in container. |
 | NUTEXB| ✅ | ✅ | Smash Ultimate textures. |
 | TXTG| ✅ | ✅ | TOTK textures. Can now create new + better format support. |
