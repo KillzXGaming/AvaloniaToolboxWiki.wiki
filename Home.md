@@ -75,7 +75,7 @@ A list of supported formats (not all atm)
 | IGA_PAK| ✅ | ✅ | Crash Team Racing texture (Switch) |
 | STPL| ✅ | ❌ | Camelot compressed TPL. |
 
-Model/Effect/Resource data
+### Model/Effect/Resource data
 
 | Format | Read | Write | Notes|
 | :--- | :---: | :---: | :---: |
@@ -86,6 +86,7 @@ Model/Effect/Resource data
 | NSBMD| ✅ | ✅ | DS models. Export only. |
 | PTCL| ✅ | ✅ | Switch v20-v55. Wii U and 3DS planned.|
 | BMMDL| ✅ | ❌ | Metroid Dread model. |
+| BIN| ✅ | ❌ | MKAGPDX model.  Can preview skeletal animations (.bike) too. |
 | GFMDL| ✅ | ✅ | Game freak model (older Switch games) |
 | DICT/DATA| ✅ | ❌ | Punch Out Wii, Spider-Man, Metroid Fed Force, LM2/LM2HD, LM3. Some games can write back with texture edits.  |
 | GLG ✅ | ❌ | Mario Strikers GCN model. |
@@ -102,7 +103,21 @@ Model/Effect/Resource data
 | MT MDL| ✅ | ❌ | Monster Hunter model (Switch) |
 | MT TEX| ✅ | ❌ | Monster Hunter texture (Switch) |
 
+### Shaders. 
+
+These are purely for viewing decompiled code.
+
+| Format | Notes|
+| :--- | :---: |
+| BFSHA | Features variation searcher tool and useful xml meta data per variation.  |
+| BNSH | |
+| NUSHDB| |
+| GSH| |
+| SHARC| |
+| SHARCFB| Can now preview variation and shader data. |
+
 ### Audio
+
 | Format | Read | Write | Notes|
 | :--- | :---: | :---: | :---: |
 | BARS| ✅ | ✅ | Supports latest v5. Can now add/remove entries. Does not edit MINF files (instrument data). |
