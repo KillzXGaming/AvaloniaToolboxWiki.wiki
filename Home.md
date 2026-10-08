@@ -80,7 +80,7 @@ Model/Effect/Resource data
 | Format | Read | Write | Notes|
 | :--- | :---: | :---: | :---: |
 | BFRES| ✅ | ✅ | |
-| BCRES/BCH| ✅ | ✅ | 3DS nideks, Export/import support and simple UI. For any advanced usage, CTR Studio is needed. |
+| BCRES/BCH| ✅ | ✅ | 3DS models, Export/import support and simple UI. For any advanced usage, CTR Studio is needed. |
 | BRRES| ✅ | ✅ | Wii models. Export/import support (static meshes only for import).  |
 | BMD/BDL| ✅ | ✅ | GCN models. Export with import planned. Can now preview BCK skeletal animations too. |
 | NSBMD| ✅ | ✅ | DS models. Export only. |
