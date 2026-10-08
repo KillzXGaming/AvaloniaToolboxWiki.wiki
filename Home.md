@@ -2,52 +2,64 @@ Welcome to the AvaloniaToolboxWiki wiki!
 
 A list of supported formats (not all atm)
 
-Nintendo Wii U/Switch
+### Archive
+
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
+| GARC| ✅ | ✅ | Game Freak 3DS archive. |
+| GFPAK| ✅ | ✅ | Game Freak Switch archive. Has better up to date hashes. |
+| SARC| ✅ | ✅ | Common 3DS/WiiU/Switch archive. |
+| NARC| ✅ | ✅ | Common DS archive. |
+| GFA| ✅ | ✅ | Good Feel Archive. Can now fully edit and can decode BPE type. LZ10 encoding is used for BPE on save. |
+| RARC| ✅ | ✅ | Common GCN archive. |
+| U8| ✅ | ✅ | Common Wii archive. |
+| LZARC| ✅ | ✅ | Paper Mario archive used in Color Splash. Can write back and now add/remove files. |
+| APAK| ✅ | ✅ | TMS-FE archive. |
+| PKG| ✅ | ✅ | Metroid Dread & Metroid Samus Returns archive. |
+
+### Compression 
+
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
+| SZS| ✅ | ✅ | Yaz0 compression. |
+| SZP| ✅ | ✅ | Yay0 compression. |
+
+### Parameter
 
 | Format | Read | Write | Notes|
 | :--- | :---: | :---: | :---: |
 | BYAML| ✅ | ✅ | Versions 1 - 7. TOTK, SP3, etc|
-| BFRES| ✅ | ✅ | |
 | AAMP| ✅ | ✅ | Versions 1 - 2 |
-| PTCL| ✅ | ✅ | Switch v20-v55. Wii U and 3DS planned.|
-| SARC| ✅ | ✅ | |
-| NARC| ✅ | ✅ | |
-| SZS| ✅ | ✅ | Yaz0 compression. |
+
+### Texture
 | GTX| ✅ | ✅ | Common Wii U texture format. Can now add/remove in container. |
 | NUTEXB| ✅ | ✅ | Smash Ultimate textures. |
 | TXTG| ✅ | ✅ | TOTK textures. Can now create new + better format support. |
 | BNTX| ✅ | ✅ | Common Switch texture format. |
 | XTX| ✅ | ✅ | Common Switch texture format. Can now create new and add/remove in container. |
-| ASTC| ✅ | ✅ | Can encode. |
+| ASTC| ✅ | ✅ | Can now encode. |
+| BMTXT| ✅ | ✅ | Metroid Dread & Metroid Samus Returns textures. |
 
-Nintendo GCN/Wii
+Model/Effect/Resource data
 
 | Format | Read | Write | Notes|
 | :--- | :---: | :---: | :---: |
-| RARC| ✅ | ✅ | |
-| U8| ✅ | ✅ | |
-| SZP| ✅ | ✅ | Yay0 compression. |
+| BFRES| ✅ | ✅ | |
+| PTCL| ✅ | ✅ | Switch v20-v55. Wii U and 3DS planned.|
+| BMMDL| ✅ | ❌ | Metroid Dread model. |
+| GFMDL| ✅ | ✅ | Game freak model (older Switch games) |
+| DICT/DATA| ✅ | ❌ | Punch Out Wii, Spider-Man, Metroid Fed Force, LM2/LM2HD, LM3. Some games can write back with texture edits.  |
+| GLG ✅ | ❌ | Mario Strikers GCN model. |
+| RLG ✅ | ❌ | Mario Strikers Wii model.  |
+| GLT ✅ | ✅ | Mario Strikers GCN textures.  |
+| RLT ✅ | ✅ | Mario Strikers Wii textures.  |
+| RSC | ✅ | ❌ | Wario World models/textures/animation viewing. |
 | MDL| ✅ | ✅ | LM1 mdl models. Can export models and edit textures. |
 | BIN| ✅ | ✅ | LM1 bin models. Can export models and edit textures. |
 | KEY| ✅ | ❌ | LM1 key animations. |
-| RSC | ✅ | ❌ | Wario World models/textures/animation viewing. |
 
-Next Level Games
 
-| Format | Read | Write | Notes|
-| :--- | :---: | :---: | :---: |
-| DICT/DATA| ✅ | ❌ | Punch Out Wii, Spider-Man, Metroid Fed Force, LM2/LM2HD, LM3. Some games can write back with texture edits.  |
-| GLG ✅ | ❌ |  |
-| RLG ✅ | ❌ |  |
-| GLT ✅ | ✅ |  |
-| RLT ✅ | ✅ |  |
 
-Gamefreak
-
-| Format | Read | Write | Notes|
-| :--- | :---: | :---: | :---: |
-| GFPAK| ✅ | ✅ | |
-| GFMDL| ✅ | ✅ | |
 
 
 ## BYAML
