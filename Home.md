@@ -83,6 +83,22 @@ Model/Effect/Resource data
 | BIN| ✅ | ✅ | LM1 bin models. Can export models and edit textures. |
 | KEY| ✅ | ❌ | LM1 key animations. |
 
+### Audio
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
+| BARS| ✅ | ✅ | Supports latest v5. Can now add/remove entries. Does not edit MINF files (instrument data). |
+| BWAV| ✅ | ✅ | Can decode/encode and play back. |
+| BFWAV| ✅ | ✅ | Can decode/encode and play back. |
+| BCWAV| ✅ | ✅ | Can decode/encode and play back. |
+| BRWAV| ✅ | ✅ | Can decode/encode and play back. |
+| BFSTM| ✅ | ✅ | Can decode/encode and play back. |
+
+### Text
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
+| NKN| ✅ | ✅ | Encoded csv found in bezel engine. |
+| BSMAT| ✅ | ✅ | Metroid Dread materials editable as text. |
+
 ### Collision
 
 | Format | Read | Write | Notes|
