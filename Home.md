@@ -9,13 +9,35 @@ A list of supported formats (not all atm)
 | GARC| ✅ | ✅ | Game Freak 3DS archive. |
 | GFPAK| ✅ | ✅ | Game Freak Switch archive. Has better up to date hashes. |
 | SARC| ✅ | ✅ | Common 3DS/WiiU/Switch archive. |
+| BEA| ✅ | ✅ | Bezel engine archive. |
+| VIBS| ✅ | ✅ | Joycon Vibration Archive. |
 | NARC| ✅ | ✅ | Common DS archive. |
 | GFA| ✅ | ✅ | Good Feel Archive. Can now fully edit and can decode BPE type. LZ10 encoding is used for BPE on save. |
 | RARC| ✅ | ✅ | Common GCN archive. |
 | U8| ✅ | ✅ | Common Wii archive. |
+| PAC| ✅ | ✅ | MKGPDX archive |
+| TMPK| ✅ | ✅ | TPHD archive |
+| BG4| ✅ | ✅ | Alpha Dream Team archive |
+| ME01| ✅ | ✅ | Mii archive |
+| HIX/HAR| ✅ | ✅ | GCN/Wii emulator archive  used in all starts/galaxy 1+2. |
+| BNR| ✅ | ✅ | Wii banner. Simply for editing U8 inside.|
 | LZARC| ✅ | ✅ | Paper Mario archive used in Color Splash. Can write back and now add/remove files. |
 | APAK| ✅ | ✅ | TMS-FE archive. |
 | PKG| ✅ | ✅ | Metroid Dread & Metroid Samus Returns archive. |
+| SDF| ✅ | ✅ | Snowdrop engine. Still targets same older version STB used. |
+| GAR| ✅ | ✅ | Grezzo Archive |
+| ZAR| ✅ | ✅ | Zelda/Grezzo Archive |
+| PAK| ✅ | ✅ | Retro Studios Archive (DKCTF + MPR) |
+| DAT| ✅ | ❌ | Platinum Games DAT. |
+| PKZ| ✅ | ❌ | Platinum Games PKZ. |
+| XCI/NSP/NCA| ✅ | ❌ | Common rom formats. Latest version with game update support. |
+| 3DS| ✅ | ❌ | 3DS roms. |
+| NDS| ✅ | ❌ | DS roms. |
+| ISO| ✅ | ❌ | GCN roms. |
+| DARC| ✅ | ❌ | Common 3DS archive. Saving is planned. |
+| NXARC| ✅ | ❌ | Switch archive. Forget what uses this. |
+
+
 
 ### Compression 
 
@@ -61,9 +83,12 @@ Model/Effect/Resource data
 | BIN| ✅ | ✅ | LM1 bin models. Can export models and edit textures. |
 | KEY| ✅ | ❌ | LM1 key animations. |
 
+### Collision
 
-
-
+| Format | Read | Write | Notes|
+| :--- | :---: | :---: | :---: |
+| CSB/CTB| ✅ | ✅ | Paper Mario WiiU/Switch Collision |
+| KCL| ✅ | ✅ | Common collision used in Wii U and older Switch games. |
 
 ## BYAML
 
