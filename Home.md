@@ -85,6 +85,7 @@ A list of supported formats (not all atm)
 | BMD/BDL| ✅ | ✅ | GCN models. Export with import planned. Can now preview BCK skeletal animations too. |
 | NSBMD| ✅ | ✅ | DS models. Export only. |
 | PTCL| ✅ | ✅ | Switch v20-v55. Wii U and 3DS planned.|
+| CMD| ✅ | ✅ | Grezzo 3DS model. No importer atm. |
 | BMMDL| ✅ | ❌ | Metroid Dread model. |
 | BIN| ✅ | ❌ | MKAGPDX model.  Can preview skeletal animations (.bike) too. |
 | GFMDL| ✅ | ✅ | Game freak model (older Switch games) |
