@@ -154,7 +154,7 @@ These are purely for viewing decompiled code.
 
 ## BYAML
 
-<img width="1555" height="550" alt="image" src="https://github.com/user-attachments/assets/c3a9168f-8f42-47d8-9eaa-fbd8ed8410b8" />
+<img width="1555" height="500" alt="image" src="https://github.com/user-attachments/assets/c3a9168f-8f42-47d8-9eaa-fbd8ed8410b8" />
 
 Now supports copy/paste. Settings can now default the text converter to yaml or xml.
 
