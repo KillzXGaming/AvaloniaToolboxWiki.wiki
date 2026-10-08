@@ -89,10 +89,10 @@ A list of supported formats (not all atm)
 | BIN| ✅ | ❌ | MKAGPDX model.  Can preview skeletal animations (.bike) too. |
 | GFMDL| ✅ | ✅ | Game freak model (older Switch games) |
 | DICT/DATA| ✅ | ❌ | Punch Out Wii, Spider-Man, Metroid Fed Force, LM2/LM2HD, LM3. Some games can write back with texture edits.  |
-| GLG ✅ | ❌ | Mario Strikers GCN model. |
-| RLG ✅ | ❌ | Mario Strikers Wii model.  |
-| GLT ✅ | ✅ | Mario Strikers GCN textures.  |
-| RLT ✅ | ✅ | Mario Strikers Wii textures.  |
+| GLG | ✅ | ❌ | Mario Strikers GCN model. |
+| RLG | ✅ | ❌ | Mario Strikers Wii model.  |
+| GLT | ✅ | ✅ | Mario Strikers GCN textures.  |
+| RLT | ✅ | ✅ | Mario Strikers Wii textures.  |
 | RSC | ✅ | ❌ | Wario World models/textures/animation viewing. |
 | MDL| ✅ | ✅ | LM1 mdl models. Can export models and edit textures. |
 | BIN| ✅ | ✅ | LM1 bin models. Can export models and edit textures. |
